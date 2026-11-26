@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="TaskFlow Pro - Premium task management application">
+
+    <title>TaskFlow Pro | Smart Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="ambient-bg">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="orb orb-three"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Main Application -->
+    <main class="app-container">
+
+        <!-- Header -->
+        <header class="header">
+
+            <div class="logo">✦</div>
+
+            <div class="brand-tag">
+                YOUR PERSONAL PRODUCTIVITY SPACE
+            </div>
+
+            <h1>TaskFlow <span>Pro.</span></h1>
+
+            <p>Plan smarter. Stay focused. Get things done.</p>
+
+        </header>
+
+        <!-- Dashboard -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon purple">▤</div>
+                <span id="totalTasks">0</span>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">◷</div>
+                <span id="pendingTasks">0</span>
+                <p>Pending Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <span id="completedTasks">0</span>
+                <p>Completed</p>
+            </div>
+
+        </section>
+
+        <!-- Task Manager -->
+        <section class="todo-container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">WORKSPACE</span>
+                    <h2>My Tasks <span>✦</span></h2>
+                    <p>Manage your daily activities.</p>
+                </div>
+
+                <div class="live-status">
+                    <span class="status-dot"></span>
+                    Live
+                </div>
+            </div>
+
+            <!-- Add Task Form -->
+            <form id="taskForm" class="input-section">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What needs to be done today?"
+                    maxlength="150"
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" class="add-btn">
+                    <span>+</span> Add Task
+                </button>
+
+            </form>
+
+            <!-- Filters -->
+            <div class="filter-heading">
+                <span>YOUR ACTIVITY</span>
+                <span id="taskCount">0 tasks</span>
+            </div>
+
+            <div class="filters">
+
+                <button
+                    class="filter-btn active"
+                    data-filter="all"
+                    type="button">
+                    All Tasks
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="pending"
+                    type="button">
+                    Pending
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="completed"
+                    type="button">
+                    Completed
+                </button>
+
+            </div>
+
+            <!-- Task List -->
+            <ul id="taskList" class="task-list"></ul>
+
+            <!-- Footer Controls -->
+            <div class="bottom-section">
+
+                <p id="taskMessage">
+                    Your productivity journey starts here.
+                </p>
+
+                <button
+                    id="clearCompleted"
+                    class="clear-btn"
+                    type="button">
+                    Clear Completed
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>Designed with passion. Built for productivity.</p>
+            <p class="footer-brand">
+                TASKFLOW PRO © 2026
+            </p>
+            <p>HTML • CSS • JAVASCRIPT</p>
+        </footer>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
